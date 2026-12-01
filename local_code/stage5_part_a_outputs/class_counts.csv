@@ -1,0 +1,17 @@
+dataset,class,total,train,val,test,unlabeled
+cora,Case_Based,298,20,10,150,118
+cora,Genetic_Algorithms,418,20,10,150,238
+cora,Neural_Networks,818,20,10,150,638
+cora,Probabilistic_Methods,426,20,10,150,246
+cora,Reinforcement_Learning,217,20,10,150,37
+cora,Rule_Learning,180,20,10,150,0
+cora,Theory,351,20,10,150,171
+citeseer,AI,249,20,10,200,19
+citeseer,Agents,596,20,10,200,366
+citeseer,DB,701,20,10,200,471
+citeseer,HCI,508,20,10,200,278
+citeseer,IR,668,20,10,200,438
+citeseer,ML,590,20,10,200,360
+pubmed,0,4103,20,10,200,3873
+pubmed,1,7739,20,10,200,7509
+pubmed,2,7875,20,10,200,7645
