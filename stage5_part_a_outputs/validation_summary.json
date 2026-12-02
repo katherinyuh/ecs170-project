@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "torch_version": "2.7.1+cpu",
+  "numpy_version": "2.3.5",
+  "datasets": [
+    {
+      "dataset": "cora",
+      "status": "PASS",
+      "checks": [
+        "README dimensions and link counts",
+        "feature/label/index tensor dtypes",
+        "finite feature and adjacency values",
+        "sparse symmetric normalized adjacency with loops",
+        "node ID mapping round trip",
+        "saved-file fingerprints and class mapping",
+        "required per-class train/test counts",
+        "disjoint split coverage",
+        "same-seed reproducibility and different-seed sensitivity",
+        "full-graph sparse multiplication and backpropagation"
+      ],
+      "split_sizes": {
+        "idx_train": 140,
+        "idx_val": 70,
+        "idx_test": 1050,
+        "idx_unlabeled": 1448
+      }
+    },
+    {
+      "dataset": "citeseer",
+      "status": "PASS",
+      "checks": [
+        "README dimensions and link counts",
+        "feature/label/index tensor dtypes",
+        "finite feature and adjacency values",
+        "sparse symmetric normalized adjacency with loops",
+        "node ID mapping round trip",
+        "saved-file fingerprints and class mapping",
+        "required per-class train/test counts",
+        "disjoint split coverage",
+        "same-seed reproducibility and different-seed sensitivity",
+        "full-graph sparse multiplication and backpropagation"
+      ],
+      "split_sizes": {
+        "idx_train": 120,
+        "idx_val": 60,
+        "idx_test": 1200,
+        "idx_unlabeled": 1932
+      }
+    },
+    {
+      "dataset": "pubmed",
+      "status": "PASS",
+      "checks": [
+        "README dimensions and link counts",
+        "feature/label/index tensor dtypes",
+        "finite feature and adjacency values",
+        "sparse symmetric normalized adjacency with loops",
+        "node ID mapping round trip",
+        "saved-file fingerprints and class mapping",
+        "required per-class train/test counts",
+        "disjoint split coverage",
+        "same-seed reproducibility and different-seed sensitivity",
+        "full-graph sparse multiplication and backpropagation"
+      ],
+      "split_sizes": {
+        "idx_train": 60,
+        "idx_val": 30,
+        "idx_test": 600,
+        "idx_unlabeled": 19027
+      }
+    }
+  ]
+}

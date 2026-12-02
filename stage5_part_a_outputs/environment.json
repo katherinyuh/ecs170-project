@@ -1,0 +1,20 @@
+{
+  "source_repository": "https://github.com/katherinyuh/ecs170-project",
+  "source_commit": "3c95d8bbcd34889578ec4d60d4a6dbf5b34836d3",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "torch": "2.7.1+cpu"
+  },
+  "verified_device": "cpu",
+  "utility_tests": {
+    "command": "python -m unittest discover -s script/stage_5_script -p test_part_a.py -v",
+    "tests_run": 9,
+    "result": "PASS"
+  },
+  "notebook_checks": "JSON/notebook schema and syntax of all code cells; Colab upload/download UI not executed locally",
+  "scope": "Part A data preparation, fixed splits, evaluation and plotting utilities; no GCN experiment results"
+}

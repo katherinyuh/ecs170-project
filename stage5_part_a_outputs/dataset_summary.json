@@ -1,0 +1,208 @@
+[
+  {
+    "dataset": "cora",
+    "nodes": 2708,
+    "features": 1433,
+    "classes": 7,
+    "class_names": [
+      "Case_Based",
+      "Genetic_Algorithms",
+      "Neural_Networks",
+      "Probabilistic_Methods",
+      "Reinforcement_Learning",
+      "Rule_Learning",
+      "Theory"
+    ],
+    "raw_link_rows": 5429,
+    "raw_self_loop_rows": 0,
+    "normalized_adjacency_nnz": 13264,
+    "undirected_edges_without_loops": 5278,
+    "seed": 42,
+    "validation_per_class": 10,
+    "feature_preprocessing": "original float32 features; no row normalization",
+    "adjacency_preprocessing": "binary, symmetrized, one self-loop per node; D^-1/2 A D^-1/2",
+    "split_sizes": {
+      "idx_train": 140,
+      "idx_val": 70,
+      "idx_test": 1050,
+      "idx_unlabeled": 1448
+    },
+    "class_counts": {
+      "Case_Based": {
+        "total": 298,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 118
+      },
+      "Genetic_Algorithms": {
+        "total": 418,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 238
+      },
+      "Neural_Networks": {
+        "total": 818,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 638
+      },
+      "Probabilistic_Methods": {
+        "total": 426,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 246
+      },
+      "Reinforcement_Learning": {
+        "total": 217,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 37
+      },
+      "Rule_Learning": {
+        "total": 180,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 0
+      },
+      "Theory": {
+        "total": 351,
+        "train": 20,
+        "val": 10,
+        "test": 150,
+        "unlabeled": 171
+      }
+    },
+    "node_sha256": "b8ebed0fd45e53995abafd1b70cf6a9fcc8f86abc5826d69b97fe6ca46e9c8ee",
+    "link_sha256": "ec1a372391b7f0f60a6aff0084e8abd8f19f0faa7e1f2441a41c492042d5945e"
+  },
+  {
+    "dataset": "citeseer",
+    "nodes": 3312,
+    "features": 3703,
+    "classes": 6,
+    "class_names": [
+      "AI",
+      "Agents",
+      "DB",
+      "HCI",
+      "IR",
+      "ML"
+    ],
+    "raw_link_rows": 4715,
+    "raw_self_loop_rows": 124,
+    "normalized_adjacency_nnz": 12384,
+    "undirected_edges_without_loops": 4536,
+    "seed": 42,
+    "validation_per_class": 10,
+    "feature_preprocessing": "original float32 features; no row normalization",
+    "adjacency_preprocessing": "binary, symmetrized, one self-loop per node; D^-1/2 A D^-1/2",
+    "split_sizes": {
+      "idx_train": 120,
+      "idx_val": 60,
+      "idx_test": 1200,
+      "idx_unlabeled": 1932
+    },
+    "class_counts": {
+      "AI": {
+        "total": 249,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 19
+      },
+      "Agents": {
+        "total": 596,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 366
+      },
+      "DB": {
+        "total": 701,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 471
+      },
+      "HCI": {
+        "total": 508,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 278
+      },
+      "IR": {
+        "total": 668,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 438
+      },
+      "ML": {
+        "total": 590,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 360
+      }
+    },
+    "node_sha256": "0c5dec749ff43f317e9df992bd1a1ee2106d64251ee2337eb5f78971bf9e9898",
+    "link_sha256": "c6069e44df3fbd67ffabe4aa0af8d9e3d6c371af01c8663d9a91680a5e9119b9"
+  },
+  {
+    "dataset": "pubmed",
+    "nodes": 19717,
+    "features": 500,
+    "classes": 3,
+    "class_names": [
+      "0",
+      "1",
+      "2"
+    ],
+    "raw_link_rows": 44324,
+    "raw_self_loop_rows": 0,
+    "normalized_adjacency_nnz": 108365,
+    "undirected_edges_without_loops": 44324,
+    "seed": 42,
+    "validation_per_class": 10,
+    "feature_preprocessing": "original float32 features; no row normalization",
+    "adjacency_preprocessing": "binary, symmetrized, one self-loop per node; D^-1/2 A D^-1/2",
+    "split_sizes": {
+      "idx_train": 60,
+      "idx_val": 30,
+      "idx_test": 600,
+      "idx_unlabeled": 19027
+    },
+    "class_counts": {
+      "0": {
+        "total": 4103,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 3873
+      },
+      "1": {
+        "total": 7739,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 7509
+      },
+      "2": {
+        "total": 7875,
+        "train": 20,
+        "val": 10,
+        "test": 200,
+        "unlabeled": 7645
+      }
+    },
+    "node_sha256": "971f5ca73b7c1b514856fc770f66d4af884edfa5ec1c157acdc1cee19ab9f8f1",
+    "link_sha256": "bc562730d6a8f0ac852a99477554874c7cb9debe5ff7045c8a88ce93cc0d447f"
+  }
+]
