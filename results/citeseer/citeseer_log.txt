@@ -1,0 +1,150 @@
+Dataset citeseer: 3312 nodes, 3703 features, 6 classes, 4536 undirected edges
+Split from citeseer_splits.npz (seed 42): train 120, val 60, test 1200, unused 1932
+Seeds: [0, 1, 2, 3, 4]
+
+=== baseline: 2-layer GCN, 16 hidden ===
+Epoch   1 | train loss 1.7880 acc 0.442 | val loss 1.7907 acc 0.250
+Epoch  20 | train loss 1.5882 acc 0.950 | val loss 1.7286 acc 0.633
+Epoch  40 | train loss 1.2413 acc 0.950 | val loss 1.6019 acc 0.650
+Epoch  60 | train loss 0.8952 acc 0.967 | val loss 1.4601 acc 0.650
+Epoch  80 | train loss 0.6547 acc 0.967 | val loss 1.3437 acc 0.683
+Epoch 100 | train loss 0.5075 acc 0.983 | val loss 1.2615 acc 0.700
+Epoch 120 | train loss 0.4169 acc 0.983 | val loss 1.2131 acc 0.650
+Epoch 140 | train loss 0.3571 acc 0.992 | val loss 1.1713 acc 0.733
+Epoch 160 | train loss 0.3121 acc 0.992 | val loss 1.1434 acc 0.650
+Epoch 180 | train loss 0.2751 acc 0.992 | val loss 1.1176 acc 0.717
+Epoch 200 | train loss 0.2502 acc 1.000 | val loss 1.1090 acc 0.700
+  seed 0: val accuracy 0.7167, test accuracy 0.6392, macro F1 0.6245, best epoch 195, 9.4s
+  Parameters: [{'layer': 'GraphConv 1', 'shape': '3703 -> 16', 'parameters': 59264}, {'layer': 'GraphConv 2', 'shape': '16 -> 6', 'parameters': 102}] total 59366
+saving results...
+  seed 1: val accuracy 0.6667, test accuracy 0.6350, macro F1 0.6254, best epoch 191, 8.7s
+  seed 2: val accuracy 0.6833, test accuracy 0.6350, macro F1 0.6195, best epoch 200, 8.7s
+  seed 3: val accuracy 0.6667, test accuracy 0.6300, macro F1 0.6238, best epoch 196, 8.7s
+  seed 4: val accuracy 0.7167, test accuracy 0.6383, macro F1 0.6271, best epoch 200, 8.9s
+  -> baseline: val accuracy 69.0%, test accuracy 63.5 +/- 0.3%, macro F1 62.4%
+
+=== hidden_64: 2-layer GCN, 64 hidden ===
+Epoch   1 | train loss 1.7864 acc 0.300 | val loss 1.7902 acc 0.317
+Epoch  20 | train loss 1.4409 acc 0.958 | val loss 1.6760 acc 0.617
+Epoch  40 | train loss 0.8983 acc 0.975 | val loss 1.4697 acc 0.683
+Epoch  60 | train loss 0.5370 acc 0.975 | val loss 1.2970 acc 0.633
+Epoch  80 | train loss 0.3827 acc 0.983 | val loss 1.1974 acc 0.650
+Epoch 100 | train loss 0.2977 acc 0.992 | val loss 1.1428 acc 0.700
+Epoch 120 | train loss 0.2520 acc 1.000 | val loss 1.1131 acc 0.683
+Epoch 140 | train loss 0.2123 acc 0.992 | val loss 1.0846 acc 0.700
+Epoch 160 | train loss 0.1858 acc 1.000 | val loss 1.0652 acc 0.683
+Epoch 180 | train loss 0.1684 acc 1.000 | val loss 1.0656 acc 0.667
+Epoch 200 | train loss 0.1489 acc 1.000 | val loss 1.0460 acc 0.700
+  seed 0: val accuracy 0.7000, test accuracy 0.6467, macro F1 0.6356, best epoch 197, 9.0s
+  seed 1: val accuracy 0.7000, test accuracy 0.6350, macro F1 0.6234, best epoch 178, 9.0s
+  seed 2: val accuracy 0.7167, test accuracy 0.6467, macro F1 0.6383, best epoch 180, 9.1s
+  seed 3: val accuracy 0.6833, test accuracy 0.6442, macro F1 0.6369, best epoch 192, 9.9s
+  seed 4: val accuracy 0.6833, test accuracy 0.6392, macro F1 0.6270, best epoch 197, 9.1s
+  -> hidden_64: val accuracy 69.7%, test accuracy 64.2 +/- 0.5%, macro F1 63.2%
+
+=== one_layer: 1-layer GCN (no hidden layer) ===
+Epoch   1 | train loss 1.7857 acc 0.525 | val loss 1.7899 acc 0.367
+Epoch  20 | train loss 1.6879 acc 0.992 | val loss 1.7635 acc 0.617
+Epoch  40 | train loss 1.6343 acc 0.975 | val loss 1.7458 acc 0.633
+Epoch  60 | train loss 1.6044 acc 0.983 | val loss 1.7342 acc 0.650
+Epoch  80 | train loss 1.5858 acc 0.967 | val loss 1.7258 acc 0.650
+Epoch 100 | train loss 1.5736 acc 0.967 | val loss 1.7199 acc 0.667
+Epoch 120 | train loss 1.5648 acc 0.958 | val loss 1.7153 acc 0.650
+Epoch 140 | train loss 1.5588 acc 0.950 | val loss 1.7112 acc 0.683
+Epoch 160 | train loss 1.5544 acc 0.950 | val loss 1.7081 acc 0.650
+Epoch 180 | train loss 1.5509 acc 0.950 | val loss 1.7050 acc 0.700
+Epoch 200 | train loss 1.5478 acc 0.950 | val loss 1.7030 acc 0.683
+  seed 0: val accuracy 0.6833, test accuracy 0.6417, macro F1 0.6274, best epoch 200, 8.5s
+  seed 1: val accuracy 0.6833, test accuracy 0.6350, macro F1 0.6174, best epoch 200, 8.5s
+  seed 2: val accuracy 0.6833, test accuracy 0.6433, macro F1 0.6267, best epoch 200, 8.5s
+  seed 3: val accuracy 0.6667, test accuracy 0.6408, macro F1 0.6231, best epoch 200, 8.5s
+  seed 4: val accuracy 0.6833, test accuracy 0.6333, macro F1 0.6131, best epoch 200, 8.6s
+  -> one_layer: val accuracy 68.0%, test accuracy 63.9 +/- 0.4%, macro F1 62.2%
+
+=== three_layer: 3-layer GCN, 16-16 hidden ===
+Epoch   1 | train loss 1.7904 acc 0.167 | val loss 1.7910 acc 0.167
+Epoch  20 | train loss 1.5706 acc 0.700 | val loss 1.7044 acc 0.483
+Epoch  40 | train loss 1.0381 acc 0.858 | val loss 1.4706 acc 0.500
+Epoch  60 | train loss 0.6417 acc 0.967 | val loss 1.3105 acc 0.600
+Epoch  80 | train loss 0.4025 acc 0.983 | val loss 1.2465 acc 0.567
+Epoch 100 | train loss 0.2584 acc 1.000 | val loss 1.2222 acc 0.567
+Epoch 120 | train loss 0.1714 acc 1.000 | val loss 1.2786 acc 0.583
+Epoch 140 | train loss 0.1206 acc 1.000 | val loss 1.2025 acc 0.567
+Epoch 160 | train loss 0.0871 acc 1.000 | val loss 1.3285 acc 0.583
+Epoch 180 | train loss 0.0691 acc 1.000 | val loss 1.2046 acc 0.583
+Epoch 200 | train loss 0.0592 acc 1.000 | val loss 1.2668 acc 0.567
+  seed 0: val accuracy 0.6000, test accuracy 0.5750, macro F1 0.5621, best epoch 196, 8.9s
+  seed 1: val accuracy 0.6500, test accuracy 0.6075, macro F1 0.6039, best epoch 194, 8.9s
+  seed 2: val accuracy 0.6500, test accuracy 0.6050, macro F1 0.5980, best epoch 164, 8.9s
+  seed 3: val accuracy 0.6500, test accuracy 0.6217, macro F1 0.6170, best epoch 167, 8.9s
+  seed 4: val accuracy 0.6833, test accuracy 0.6200, macro F1 0.6078, best epoch 139, 8.3s
+  -> three_layer: val accuracy 64.7%, test accuracy 60.6 +/- 1.7%, macro F1 59.8%
+
+=== no_dropout: 2-layer GCN, no dropout ===
+Epoch   1 | train loss 1.7863 acc 0.558 | val loss 1.7905 acc 0.250
+Epoch  20 | train loss 1.4618 acc 0.950 | val loss 1.6917 acc 0.600
+Epoch  40 | train loss 1.0301 acc 0.958 | val loss 1.5317 acc 0.633
+Epoch  60 | train loss 0.7024 acc 0.975 | val loss 1.3847 acc 0.667
+Epoch  80 | train loss 0.5192 acc 0.983 | val loss 1.2842 acc 0.683
+Epoch 100 | train loss 0.4141 acc 0.992 | val loss 1.2169 acc 0.700
+Epoch 120 | train loss 0.3472 acc 0.992 | val loss 1.1698 acc 0.717
+Epoch 140 | train loss 0.3006 acc 0.992 | val loss 1.1347 acc 0.717
+Epoch 160 | train loss 0.2663 acc 1.000 | val loss 1.1080 acc 0.717
+Epoch 180 | train loss 0.2400 acc 1.000 | val loss 1.0879 acc 0.717
+Epoch 200 | train loss 0.2190 acc 1.000 | val loss 1.0711 acc 0.717
+  seed 0: val accuracy 0.7167, test accuracy 0.6392, macro F1 0.6253, best epoch 200, 1.8s
+  seed 1: val accuracy 0.7333, test accuracy 0.6300, macro F1 0.6170, best epoch 200, 1.7s
+  seed 2: val accuracy 0.6833, test accuracy 0.6308, macro F1 0.6160, best epoch 200, 1.8s
+  seed 3: val accuracy 0.7000, test accuracy 0.6250, macro F1 0.6155, best epoch 200, 1.8s
+  seed 4: val accuracy 0.7167, test accuracy 0.6292, macro F1 0.6148, best epoch 200, 1.8s
+  -> no_dropout: val accuracy 71.0%, test accuracy 63.1 +/- 0.5%, macro F1 61.8%
+
+=== no_feature_norm: 2-layer GCN, raw features (no row normalization) ===
+Epoch   1 | train loss 1.6617 acc 0.742 | val loss 1.7495 acc 0.417
+Epoch  20 | train loss 0.0432 acc 1.000 | val loss 1.1118 acc 0.650
+Epoch  40 | train loss 0.0067 acc 1.000 | val loss 1.1286 acc 0.633
+Epoch  60 | train loss 0.0052 acc 1.000 | val loss 1.0946 acc 0.633
+Epoch  80 | train loss 0.0042 acc 1.000 | val loss 1.1183 acc 0.633
+Epoch 100 | train loss 0.0034 acc 1.000 | val loss 1.0870 acc 0.633
+Epoch 120 | train loss 0.0032 acc 1.000 | val loss 1.1795 acc 0.617
+Epoch 140 | train loss 0.0028 acc 1.000 | val loss 1.0933 acc 0.617
+Epoch 160 | train loss 0.0019 acc 1.000 | val loss 1.1435 acc 0.700
+Epoch 180 | train loss 0.0018 acc 1.000 | val loss 1.1394 acc 0.633
+Early stop at epoch 187; best validation loss at epoch 137.
+  seed 0: val accuracy 0.6667, test accuracy 0.5983, macro F1 0.5897, best epoch 137, 8.1s
+  seed 1: val accuracy 0.6000, test accuracy 0.5875, macro F1 0.5841, best epoch 23, 3.2s
+  seed 2: val accuracy 0.6500, test accuracy 0.5983, macro F1 0.5970, best epoch 79, 5.6s
+  seed 3: val accuracy 0.5833, test accuracy 0.5908, macro F1 0.5753, best epoch 21, 3.1s
+  seed 4: val accuracy 0.6167, test accuracy 0.5875, macro F1 0.5789, best epoch 19, 3.1s
+  -> no_feature_norm: val accuracy 62.3%, test accuracy 59.2 +/- 0.5%, macro F1 58.5%
+
+=== mlp_no_graph: 2-layer MLP, same layers but no graph (A = I) ===
+Epoch   1 | train loss 1.7894 acc 0.342 | val loss 1.7915 acc 0.200
+Epoch  20 | train loss 1.5918 acc 0.992 | val loss 1.7517 acc 0.533
+Epoch  40 | train loss 1.2247 acc 1.000 | val loss 1.6715 acc 0.483
+Epoch  60 | train loss 0.8464 acc 1.000 | val loss 1.5776 acc 0.583
+Epoch  80 | train loss 0.5796 acc 1.000 | val loss 1.4997 acc 0.533
+Epoch 100 | train loss 0.4345 acc 1.000 | val loss 1.4459 acc 0.600
+Epoch 120 | train loss 0.3502 acc 1.000 | val loss 1.4166 acc 0.600
+Epoch 140 | train loss 0.2970 acc 1.000 | val loss 1.3930 acc 0.583
+Epoch 160 | train loss 0.2600 acc 1.000 | val loss 1.3850 acc 0.517
+Epoch 180 | train loss 0.2403 acc 1.000 | val loss 1.3662 acc 0.533
+Epoch 200 | train loss 0.2205 acc 1.000 | val loss 1.3526 acc 0.583
+  seed 0: val accuracy 0.5833, test accuracy 0.5125, macro F1 0.5059, best epoch 200, 8.6s
+  seed 1: val accuracy 0.5500, test accuracy 0.5325, macro F1 0.5262, best epoch 200, 8.6s
+  seed 2: val accuracy 0.5833, test accuracy 0.5292, macro F1 0.5262, best epoch 193, 8.6s
+  seed 3: val accuracy 0.5667, test accuracy 0.5258, macro F1 0.5234, best epoch 198, 8.6s
+  seed 4: val accuracy 0.5833, test accuracy 0.5200, macro F1 0.5188, best epoch 200, 8.6s
+  -> mlp_no_graph: val accuracy 57.3%, test accuracy 52.4 +/- 0.7%, macro F1 52.0%
+
+Summary
+variant             params  val acc    test accuracy  macro F1
+baseline             59366     69.0      63.5 +/- 0.3      62.4
+hidden_64           237446     69.7      64.2 +/- 0.5      63.2
+one_layer            22224     68.0      63.9 +/- 0.4      62.2
+three_layer          59638     64.7      60.6 +/- 1.7      59.8
+no_dropout           59366     71.0      63.1 +/- 0.5      61.8
+no_feature_norm      59366     62.3      59.2 +/- 0.5      58.5
+mlp_no_graph         59366     57.3      52.4 +/- 0.7      52.0
+
+Saved results to results/citeseer

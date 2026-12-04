@@ -1,0 +1,91 @@
+{
+  "seed": 0,
+  "isolated_total": 48,
+  "isolated_per_split": {
+    "idx_train": 1,
+    "idx_val": 0,
+    "idx_test": 20,
+    "idx_unlabeled": 27
+  },
+  "isolated_test": {
+    "nodes": 20,
+    "correct": 7,
+    "accuracy": 0.35,
+    "ci95_low": 0.18118954786794464,
+    "ci95_high": 0.5671494897805354
+  },
+  "connected_test": {
+    "nodes": 1180,
+    "correct": 760,
+    "accuracy": 0.6440677966101694,
+    "ci95_low": 0.6163216662109126,
+    "ci95_high": 0.6708789187322082
+  },
+  "all_test": {
+    "nodes": 1200,
+    "correct": 767,
+    "accuracy": 0.6391666666666667,
+    "ci95_low": 0.6115900599597212,
+    "ci95_high": 0.6658550790020824
+  },
+  "isolated_test_by_class": {
+    "AI": {
+      "nodes": 8,
+      "correct": 0
+    },
+    "Agents": {
+      "nodes": 2,
+      "correct": 0
+    },
+    "DB": {
+      "nodes": 2,
+      "correct": 1
+    },
+    "HCI": {
+      "nodes": 5,
+      "correct": 3
+    },
+    "IR": {
+      "nodes": 0,
+      "correct": 0
+    },
+    "ML": {
+      "nodes": 3,
+      "correct": 3
+    }
+  },
+  "isolated_vs_mlp": {
+    "isolated_test_nodes": 20,
+    "connected_test_nodes": 1180,
+    "gcn_baseline": {
+      "seed0_isolated_correct": 7,
+      "seed0_isolated_accuracy": 0.35,
+      "seed0_connected_accuracy": 0.6440677966101694,
+      "seeds0_4_isolated_accuracy_mean": 0.31,
+      "seeds0_4_isolated_accuracy_std": 0.019999999999999997,
+      "seeds0_4_isolated_accuracy_per_seed": [
+        0.35,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "seeds0_4_connected_accuracy_mean": 0.6410169491525424
+    },
+    "mlp_no_graph": {
+      "seed0_isolated_correct": 5,
+      "seed0_isolated_accuracy": 0.25,
+      "seed0_connected_accuracy": 0.5169491525423728,
+      "seeds0_4_isolated_accuracy_mean": 0.33999999999999997,
+      "seeds0_4_isolated_accuracy_std": 0.058309518948453015,
+      "seeds0_4_isolated_accuracy_per_seed": [
+        0.25,
+        0.4,
+        0.35,
+        0.4,
+        0.3
+      ],
+      "seeds0_4_connected_accuracy_mean": 0.5271186440677965
+    }
+  }
+}
